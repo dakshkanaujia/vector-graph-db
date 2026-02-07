@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+faiss-cpu
+neo4j
+sentence-transformers
+python-dotenv
+pydantic
+pydantic-settings
+networkx
+numpy
+scikit-learn
+
+spacy
+
+beautifulsoup4
+langdetect
